@@ -1,0 +1,12 @@
+.obsidian/
+.trash/
+.env
+.env.*
+*.pem
+*.key
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+.DS_Store
+Thumbs.db
